@@ -1,1 +1,3 @@
 Welcome to the Hodor wiki!
+I have finally decided to open source Hodor code to anyone interested in seeing how app works. This is just the client iOS code. The service is code is private for now. This code was written in very short span of time and as such the quality is not upto the mark. I plan to improve the structure and refactor as much as I can over the next few weeks.
+Feel free to fork, download, fix, add new functionality.
